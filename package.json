@@ -1,0 +1,23 @@
+{
+  "name": "ngrok-tunnel",
+  "version": "1.0.0",
+  "description": "TCP tunnel: public server, client, local server",
+  "main": "dist/local-server/index.js",
+  "scripts": {
+    "build": "tsc",
+    "local-server": "node dist/local-server/index.js",
+    "public-server": "node dist/public-server/index.js",
+    "client": "node dist/client/index.js",
+    "run-all": "node dist/scripts/run-all.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
